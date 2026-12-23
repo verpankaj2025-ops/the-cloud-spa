@@ -45,17 +45,11 @@ interface LocationDetailClientPageProps {
 export function LocationDetailClientPage({ location }: LocationDetailClientPageProps) {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
   const [selectedTreatment, setSelectedTreatment] = useState<string>('thai-massage');
-  const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
-
   const otherLocations = LUCKNOW_LOCATIONS.filter((loc) => loc.slug !== location.slug);
 
   const handleOpenBooking = (treatmentSlug?: string) => {
     if (treatmentSlug) setSelectedTreatment(treatmentSlug);
     setIsBookingOpen(true);
-  };
-
-  const toggleFaq = (index: number) => {
-    setOpenFaqIndex(openFaqIndex === index ? null : index);
   };
 
   return (
@@ -477,30 +471,22 @@ export function LocationDetailClientPage({ location }: LocationDetailClientPageP
 
             <div className="space-y-3 max-w-4xl mx-auto">
               {location.faqs.map((faq, idx) => (
-                <div
+                <details
                   key={idx}
-                  className="border border-[#2C3A33]/10 rounded-xl overflow-hidden transition-colors"
+                  className="border border-[#2C3A33]/10 rounded-xl overflow-hidden transition-colors bg-white"
+                  open={idx === 0}
                 >
-                  <button
-                    onClick={() => toggleFaq(idx)}
-                    className="w-full text-left p-4 sm:p-5 bg-[#FAF9F5] hover:bg-[#F4F1E8] font-serif font-bold text-sm sm:text-base text-[#1E2522] flex items-center justify-between gap-4"
-                  >
+                  <summary className="list-none cursor-pointer p-4 sm:p-5 bg-[#FAF9F5] hover:bg-[#F4F1E8] font-serif font-bold text-sm sm:text-base text-[#1E2522] flex items-center justify-between gap-4">
                     <span className="flex items-center gap-2">
                       <HelpCircle className="w-4 h-4 text-[#C5A059] shrink-0" />
                       {faq.question}
                     </span>
-                    <ChevronRight
-                      className={`w-4 h-4 text-[#C5A059] transition-transform ${
-                        openFaqIndex === idx ? 'rotate-90' : ''
-                      }`}
-                    />
-                  </button>
-                  {openFaqIndex === idx && (
-                    <div className="p-4 sm:p-5 text-xs sm:text-sm text-[#2C3A33]/85 bg-white border-t border-[#2C3A33]/10 leading-relaxed">
-                      {faq.answer}
-                    </div>
-                  )}
-                </div>
+                    <ChevronRight className="w-4 h-4 text-[#C5A059]" aria-hidden="true" />
+                  </summary>
+                  <div className="p-4 sm:p-5 text-xs sm:text-sm text-[#2C3A33]/85 border-t border-[#2C3A33]/10 leading-relaxed">
+                    {faq.answer}
+                  </div>
+                </details>
               ))}
             </div>
           </div>
