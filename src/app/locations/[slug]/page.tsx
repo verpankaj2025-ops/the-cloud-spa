@@ -10,6 +10,7 @@ import { buildPageMetadata } from '../../../lib/metadata-builder';
 import {
   generateBreadcrumbSchema,
   generateFAQSchema,
+  generateLocalBusinessSchema,
 } from '../../../lib/schema-generator';
 import { LocationDetailClientPage } from '../../../components/locations/LocationDetailClientPage';
 
@@ -156,7 +157,31 @@ export default async function LocationSlugPage({ params }: PageProps) {
     },
   };
 
-  const faqSchema = generateFAQSchema(location.faqs);
+  const directAnswerFaqs = [
+    {
+      question: 'What is the starting price for a spa session at The Cloud Spa?',
+      answer:
+        'Thai Massage starts at ₹2,499 for 60 minutes and Deep Tissue Massage starts at ₹2,799 for 60 minutes. Prices and availability can vary by treatment duration, so call or WhatsApp before visiting.',
+    },
+    {
+      question: 'How do I book a spa appointment in Gomti Nagar?',
+      answer:
+        'Call +91 94556 71995, use WhatsApp booking, or submit the appointment form on this page. The Cloud Spa is near Brijwasi Bakery in Vivek Khand 4 and is open daily from 11 AM to 8 PM.',
+    },
+    {
+      question: 'Which massage is suitable for desk-work stiffness?',
+      answer:
+        'Thai Massage is suitable for guests looking for assisted stretching and acupressure, while Deep Tissue Massage is designed for targeted muscle tension. Discuss your comfort and health needs before the session.',
+    },
+  ];
+
+  const pageLocation = {
+    ...location,
+    faqs: [...location.faqs, ...directAnswerFaqs],
+  };
+
+  const faqSchema = generateFAQSchema(pageLocation.faqs);
+  const localBusinessSchema = generateLocalBusinessSchema();
 
   return (
     <>
@@ -181,7 +206,14 @@ export default async function LocationSlugPage({ params }: PageProps) {
         }}
       />
 
-      <LocationDetailClientPage location={location} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(localBusinessSchema),
+        }}
+      />
+
+      <LocationDetailClientPage location={pageLocation} />
     </>
   );
 }
