@@ -51,17 +51,22 @@ export const FooterSection: React.FC = () => {
               Popular Spa Therapies
             </h4>
             <ul className="space-y-2 text-xs text-[#FAF9F5]/80">
-              {SPA_TREATMENTS.map((t) => (
-                <li key={t.id}>
-                  <a
-                    href={`/services/${t.slug}`}
-                    className="hover:text-[#C5A059] transition-colors flex items-center justify-between"
-                  >
-                    <span>{t.name}</span>
-                    <span className="text-[10px] text-[#C5A059]/70">From ₹{t.priceINR[60] || 2499}</span>
-                  </a>
-                </li>
-              ))}
+              {SPA_TREATMENTS.map((t) => {
+                const startingPrice = Math.min(...Object.values(t.priceINR));
+                return (
+                  <li key={t.id}>
+                    <a
+                      href={`/services/${t.slug}`}
+                      className="hover:text-[#C5A059] transition-colors flex items-center justify-between"
+                    >
+                      <span>{t.name}</span>
+                      <span className="text-[10px] text-[#C5A059]/70">
+                        From ₹{startingPrice.toLocaleString('en-IN')}
+                      </span>
+                    </a>
+                  </li>
+                );
+              })}
             </ul>
           </div>
 
