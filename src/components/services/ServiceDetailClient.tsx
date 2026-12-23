@@ -115,7 +115,7 @@ Please share slot availability.`;
                 </div>
                 <div className="flex items-center gap-2 bg-[#2C3A33]/80 p-3 rounded-xl border border-[#C5A059]/20 col-span-2 sm:col-span-1">
                   <Award className="w-4 h-4 text-[#C5A059]" />
-                  <span>Premium Organic Oils</span>
+                  <span>{treatment.id === 'thai-massage' ? 'Oil-Free Thai Techniques' : 'Premium Organic Oils'}</span>
                 </div>
               </div>
 
