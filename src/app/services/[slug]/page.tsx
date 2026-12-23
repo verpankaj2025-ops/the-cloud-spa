@@ -151,8 +151,30 @@ export default async function ServiceDetailPage({ params }: Props) {
     },
   ]);
 
+  const startingPrice = Math.min(...Object.values(treatment.priceINR));
+  const directAnswerFaqs = [
+    {
+      question: `What is the starting price for ${treatment.name} in Gomti Nagar?`,
+      answer: `${treatment.name} starts at ₹${startingPrice.toLocaleString('en-IN')} for the shortest listed session. Longer durations and availability can vary, so call or WhatsApp before visiting.`,
+    },
+    {
+      question: `How long does a ${treatment.name.toLowerCase()} session take?`,
+      answer: `${treatment.name} is available in ${treatment.durationMinutes.join(', ')} minute sessions. The team can suggest a duration based on your comfort and wellness goal.`,
+    },
+    {
+      question: `How can I book ${treatment.name.toLowerCase()} at The Cloud Spa?`,
+      answer:
+        'Call +91 94556 71995, use WhatsApp booking, or submit the appointment form. The Cloud Spa is near Brijwasi Bakery in Vivek Khand 4, Gomti Nagar and is open daily from 11 AM to 8 PM.',
+    },
+  ];
+
+  const pageTreatment = {
+    ...treatment,
+    faqs: [...treatment.faqs, ...directAnswerFaqs],
+  };
+
   const serviceSchema = generateServiceSchema(treatment);
-  const faqSchema = generateFAQSchema(treatment.faqs);
+  const faqSchema = generateFAQSchema(pageTreatment.faqs);
 
   return (
     <>
@@ -178,7 +200,7 @@ export default async function ServiceDetailPage({ params }: Props) {
       />
 
       <ServiceDetailClient
-        treatment={treatment}
+        treatment={pageTreatment}
         relatedTreatments={relatedTreatments}
         localities={TARGET_LOCALITIES}
       />
