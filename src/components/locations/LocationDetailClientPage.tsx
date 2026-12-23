@@ -134,6 +134,19 @@ export function LocationDetailClientPage({ location }: LocationDetailClientPageP
                   </div>
                 </div>
 
+                {/* Verified offer and booking proof strip */}
+                <div className="flex flex-wrap gap-2 text-xs sm:text-sm" aria-label="Verified spa offer details">
+                  <span className="rounded-full border border-[#C5A059]/40 bg-[#C5A059]/10 px-3 py-1.5 font-semibold text-[#FAF9F5]">
+                    Thai from ₹2,499
+                  </span>
+                  <span className="rounded-full border border-[#C5A059]/40 bg-[#C5A059]/10 px-3 py-1.5 font-semibold text-[#FAF9F5]">
+                    Deep Tissue from ₹2,799
+                  </span>
+                  <span className="rounded-full border border-[#FAF9F5]/20 bg-[#FAF9F5]/5 px-3 py-1.5 text-[#FAF9F5]/90">
+                    Open daily 11 AM–8 PM
+                  </span>
+                </div>
+
                 {/* Conversion Buttons */}
                 <div className="flex flex-wrap items-center gap-4 pt-4">
                   <LuxuryButton variant="gold" size="lg" onClick={() => handleOpenBooking()}>
