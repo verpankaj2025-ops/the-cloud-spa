@@ -11,7 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const meta = buildPageMetadata({
     title: 'Book Appointment Online | The Cloud Spa Gomti Nagar Lucknow',
     description:
-      'Reserve your Thai massage, deep tissue therapy, or couple spa session online at The Cloud Spa Gomti Nagar, Lucknow. Instant WhatsApp confirmation with zero advance fee.',
+      'Request a Thai massage, Deep Tissue, Couple Spa or other wellness appointment at The Cloud Spa in Gomti Nagar, Lucknow. Share your preferred service and time; the front desk will confirm availability.',
     path: '/book-now',
     keywords: [
       'Book Spa Appointment Lucknow',
