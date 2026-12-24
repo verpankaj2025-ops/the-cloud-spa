@@ -14,7 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const locationRoutes: MetadataRoute.Sitemap = LUCKNOW_LOCATIONS.map((loc) => ({
     url: `${baseUrl}/locations/${loc.slug}`,
-    lastModified: siteLastModified,
     changeFrequency: 'weekly',
     priority: 0.9,
   }));
@@ -34,25 +33,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/services`,
-      lastModified: siteLastModified,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/locations`,
-      lastModified: siteLastModified,
       changeFrequency: 'weekly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/blog`,
-      lastModified: siteLastModified,
       changeFrequency: 'daily',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/book-now`,
-      lastModified: siteLastModified,
       changeFrequency: 'daily',
       priority: 1.0,
     },
