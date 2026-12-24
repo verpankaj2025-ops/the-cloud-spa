@@ -29,26 +29,22 @@ export const metadata: Metadata = {
   metadataBase: new URL(BUSINESS_DETAILS.url),
 
   title: {
-  default: 'Best Spa in Gomti Nagar, Lucknow | The Cloud Spa',
+  default: 'Spa in Gomti Nagar, Lucknow | The Cloud Spa',
   template: '%s',
 },
 
   description:
-    'Looking for a spa near you in Lucknow? The Cloud Spa in Gomti Nagar offers Thai, Balinese, Deep Tissue, Swedish and Couple Spa experiences, plus Jacuzzi and wellness facilities.',
+    'The Cloud Spa in Gomti Nagar, Lucknow offers Thai, Balinese, Deep Tissue, Swedish and Couple Spa experiences, with appointment support near Brijwasi Bakery, Vivek Khand 4.',
 
   keywords: [
-    'Best Spa in Gomti Nagar',
-    'Spa in Gomti Nagar',
-    'Spa in Lucknow',
-    'Spa near me Lucknow',
-    'Spa near me Gomti Nagar',
-    'Best spa in Lucknow',
-    'Massage Center Gomti Nagar',
-    'Luxury Spa Lucknow',
-    'Thai Massage Lucknow',
-    'Deep Tissue Massage Lucknow',
-    'Balinese Massage Lucknow',
-    'Couple Spa Lucknow',
+    'Spa in Gomti Nagar Lucknow',
+    'Massage Center in Gomti Nagar Lucknow',
+    'Spa near Brijwasi Bakery',
+    'Spa in Vivek Khand 4',
+    'Thai Massage Gomti Nagar',
+    'Deep Tissue Massage Gomti Nagar',
+    'Balinese Massage Gomti Nagar',
+    'Couple Spa Gomti Nagar',
     'Full Body Massage Gomti Nagar',
   ],
 
@@ -67,9 +63,9 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     url: BUSINESS_DETAILS.url,
     siteName: BUSINESS_DETAILS.name,
-    title: 'Best Spa in Gomti Nagar, Lucknow | The Cloud Spa',
+    title: 'Spa in Gomti Nagar, Lucknow | The Cloud Spa',
     description:
-      'Luxury spa and massage experiences in Gomti Nagar, Lucknow with Thai, Balinese, Deep Tissue, Swedish and Couple Spa treatments, plus Jacuzzi facilities.',
+      'Thai, Balinese, Deep Tissue, Swedish and Couple Spa experiences in Gomti Nagar, Lucknow, near Brijwasi Bakery, Vivek Khand 4.',
     images: [
       {
         url: `${BUSINESS_DETAILS.url}/images/spa-placeholder.svg`,
@@ -84,7 +80,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Spa in Gomti Nagar, Lucknow | The Cloud Spa',
     description:
-      'Luxury spa and massage experiences in Gomti Nagar, Lucknow with Thai, Balinese, Deep Tissue, Swedish and Couple Spa treatments.',
+      'Thai, Balinese, Deep Tissue, Swedish and Couple Spa experiences in Gomti Nagar, Lucknow, near Brijwasi Bakery, Vivek Khand 4.',
     images: [`${BUSINESS_DETAILS.url}/images/spa-placeholder.svg`],
   },
 
