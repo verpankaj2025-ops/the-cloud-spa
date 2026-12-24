@@ -20,8 +20,8 @@
     --border-medium: rgba(44, 58, 51, 0.16);
     --border-gold: rgba(197, 160, 89, 0.30);
 
-    --font-heading: 'Playfair Display', Georgia, serif;
-    --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-heading: var(--font-playfair), 'Playfair Display', Georgia, serif;
+    --font-body: var(--font-jakarta), 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   }
 
   html {
@@ -69,11 +69,11 @@
 
 /* Typography Utility Helpers */
 .font-serif-heading {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-heading);
 }
 
 .font-sans-body {
-  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  font-family: var(--font-body);
 }
 
 /* Glassmorphism Luxury Overlay */
