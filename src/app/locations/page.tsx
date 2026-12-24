@@ -24,7 +24,7 @@ export async function generateMetadata(): Promise<Metadata> {
       'Wellness Center Gomti Nagar',
     ],
     imageUrl:
-      'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
+      '${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp',
     type: 'website',
   });
 
@@ -42,7 +42,7 @@ export async function generateMetadata(): Promise<Metadata> {
       type: 'website',
       images: [
         {
-          url: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
+          url: '${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp',
           width: 1200,
           height: 630,
           alt: 'The Cloud Spa Locations Directory - Gomti Nagar Lucknow',
@@ -54,7 +54,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: meta.twitter.title,
       description: meta.twitter.description,
       images: [
-        'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
+        '${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp',
       ],
     },
     other: {
