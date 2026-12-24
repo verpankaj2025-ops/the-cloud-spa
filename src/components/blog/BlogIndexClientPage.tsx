@@ -33,6 +33,7 @@ import { LuxuryButton } from '../ui/LuxuryButton';
 import { LuxuryBadge } from '../ui/LuxuryBadge';
 import { BlogPost, BlogCategory } from '../../types/blog';
 import { BLOG_POSTS } from '../../constants/blog-posts';
+import { INDEXABLE_BLOG_SLUGS } from '../../constants/seo-keywords';
 import { BLOG_CATEGORIES } from '../../constants/blog-categories';
 import { BUSINESS_DETAILS } from '../../constants/business';
 import { SPA_TREATMENTS } from '../../constants/services';
@@ -64,7 +65,7 @@ export function BlogIndexClientPage() {
 
   // Filter posts based on search, category, and tag
   const filteredPosts = useMemo(() => {
-    return BLOG_POSTS.filter((post) => {
+    return BLOG_POSTS.filter((post) => INDEXABLE_BLOG_SLUGS.includes(post.slug as (typeof INDEXABLE_BLOG_SLUGS)[number])).filter((post) => {
       // Category Filter
       if (selectedCategory !== 'all') {
         const catMatch =
