@@ -57,7 +57,7 @@ export const WhyChooseUsSection: React.FC = () => {
             THE CLOUD SPA BENCHMARK
           </LuxuryBadge>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif-heading font-bold text-[#1A1C1A]">
-            Why The Cloud Spa is Gomti Nagar’s Preferred Sanctuary
+            A Calm Wellness Stop in Gomti Nagar
           </h2>
           <p className="text-base text-[#4A4E4B] leading-relaxed">
             Find listed massage and wellness services in Vivek Khand 4, Gomti Nagar. Review the options, prices and timings before contacting the front desk.
