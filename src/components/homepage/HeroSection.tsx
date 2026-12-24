@@ -179,7 +179,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenBooking }) => {
                 className="flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-[#C5A059] text-[#1E2522] font-semibold hover:bg-[#D4AF37] transition-all text-sm shadow-md"
               >
                 <Phone className="w-4 h-4" />
-                <span>Call: {BUSINESS_DETAILS.formattedPhone}</span>
+                <span>Call to check availability: {BUSINESS_DETAILS.formattedPhone}</span>
               </a>
             </div>
           </div>
