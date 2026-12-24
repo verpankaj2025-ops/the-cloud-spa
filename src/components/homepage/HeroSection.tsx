@@ -52,7 +52,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenBooking }) => {
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif-heading font-bold text-[#FAF9F5] leading-tight tracking-tight">
-              Best Spa in{' '}
+              Spa & Wellness in{' '}
               <span className="text-[#D4AF37] italic font-normal">
                 Gomti Nagar
               </span>
