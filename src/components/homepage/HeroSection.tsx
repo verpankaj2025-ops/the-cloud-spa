@@ -6,7 +6,6 @@
 import React from 'react';
 import Image from 'next/image';
 import {
-  Star,
   ShieldCheck,
   MapPin,
   Sparkles,
@@ -123,13 +122,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenBooking }) => {
             <div className="bg-[#2C3A33]/80 border border-[#C5A059]/30 backdrop-blur-md p-6 sm:p-8 rounded-2xl shadow-2xl space-y-6">
               <div className="flex items-center justify-between pb-6 border-b border-[#FAF9F5]/10">
                 <div>
-                  <div className="flex items-center gap-1.5 text-[#D4AF37] mb-1">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-5 h-5 fill-current" />
-                    ))}
-                  </div>
-
-                  <div className="text-2xl font-serif-heading font-bold text-[#FAF9F5]">
+                    <div className="text-2xl font-serif-heading font-bold text-[#FAF9F5]">
                     Luxury Wellness Sanctuary
                   </div>
 
@@ -146,28 +139,28 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenBooking }) => {
               <div className="grid grid-cols-2 gap-4">
                 <div className="bg-[#1E2522]/60 p-4 rounded-xl border border-white/5">
                   <div className="text-2xl font-bold font-serif-heading text-[#D4AF37]">
-                    10,000+
+                    Local
                   </div>
                   <div className="text-xs text-[#A3A8A5] mt-0.5">
-                    Satisfied Guests
+                    Gomti Nagar location
                   </div>
                 </div>
 
                 <div className="bg-[#1E2522]/60 p-4 rounded-xl border border-white/5">
                   <div className="text-2xl font-bold font-serif-heading text-[#D4AF37]">
-                    15+
+                    Daily
                   </div>
                   <div className="text-xs text-[#A3A8A5] mt-0.5">
-                    Wellness Professionals
+                    appointment support
                   </div>
                 </div>
 
                 <div className="bg-[#1E2522]/60 p-4 rounded-xl border border-white/5">
                   <div className="text-2xl font-bold font-serif-heading text-[#D4AF37]">
-                    100%
+                    Current
                   </div>
                   <div className="text-xs text-[#A3A8A5] mt-0.5">
-                    Sanitized & Hygienic
+                    services and facilities
                   </div>
                 </div>
 
