@@ -21,7 +21,7 @@ export function buildPageMetadata({
   description,
   path,
   keywords = [],
-  imageUrl = `${BUSINESS_DETAILS.url}/images/spa-placeholder.svg`,
+  imageUrl = `${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp`,
   type = 'website',
   geoPlacename = 'Gomti Nagar, Lucknow',
 }: BuildMetadataParams): SEOPageMetadata {
