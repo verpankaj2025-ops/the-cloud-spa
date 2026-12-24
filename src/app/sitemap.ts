@@ -6,11 +6,8 @@ import { BLOG_POSTS } from '../constants/blog-posts';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = BUSINESS_DETAILS.url;
-  const siteLastModified = new Date();
-
   const serviceRoutes: MetadataRoute.Sitemap = SPA_TREATMENTS.map((treatment) => ({
     url: `${baseUrl}/services/${treatment.slug}`,
-    lastModified: siteLastModified,
     changeFrequency: 'weekly',
     priority: 0.9,
   }));
@@ -32,7 +29,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: baseUrl,
-      lastModified: siteLastModified,
       changeFrequency: 'weekly',
       priority: 1.0,
     },
