@@ -1,6 +1,6 @@
 /**
  * Why Choose The Cloud Spa Section Component
- * Highlighting luxury pillars, certified therapists, hygiene, and amenities
+ * Highlighting local wellness services, comfort and available facilities
  */
 
 import React from 'react';
@@ -12,39 +12,39 @@ export const WhyChooseUsSection: React.FC = () => {
   const pillars = [
     {
       icon: <Award className="w-6 h-6 text-[#C5A059]" />,
-      title: 'Certified & Expert Therapists',
+      title: 'Professional Wellness Services',
       description:
-        'Our therapists undergo rigorous training in traditional Thai, Balinese, and Swedish techniques to deliver authentic therapeutic healing.',
+        'Explore Thai, Balinese and Swedish wellness services. Ask the front desk about the available treatment and therapist for your preferred slot.',
     },
     {
       icon: <Lock className="w-6 h-6 text-[#C5A059]" />,
-      title: 'Private Acoustic VIP Rooms',
+      title: 'Private Wellness Rooms',
       description:
-        'Soundproof luxury suites equipped with ambient dimmable mood lighting, private attached showers, and individual climate controls.',
+        'Private wellness rooms and selected facilities are available depending on the service or package you choose.',
     },
     {
       icon: <ShieldCheck className="w-6 h-6 text-[#C5A059]" />,
-      title: '100% Hospital-Grade Hygiene',
+      title: 'Clean, Comfortable Setting',
       description:
-        'Freshly laundered organic cotton linens, single-use disposable kits, UV-sterilized therapy rooms, and spotless sanitation after every session.',
+        'The team prepares the treatment space for appointments. Ask about current hygiene arrangements when you book.',
     },
     {
       icon: <Droplets className="w-6 h-6 text-[#C5A059]" />,
-      title: 'Cold-Pressed Organic Essential Oils',
+      title: 'Massage & Wellness Options',
       description:
-        'We exclusively use pure cold-pressed almond, sesame, and jojoba oils infused with natural frangipani, lavender, and lemongrass essences.',
+        'Choose from the listed massage and wellness services, with duration and price shown on each service card.',
     },
     {
       icon: <Flame className="w-6 h-6 text-[#C5A059]" />,
-      title: 'Aromatherapy Steam Therapy',
+      title: 'Steam & Wellness Facilities',
       description:
-        'Opens skin pores, flushes out metabolic toxins, and enhances deep muscle relaxation before or after your body massage.',
+        'Selected steam and wellness facilities are available subject to the service, package and current availability.',
     },
     {
       icon: <Heart className="w-6 h-6 text-[#C5A059]" />,
-      title: 'Hydrotherapy Couple Jacuzzi',
+      title: 'Couple Wellness Experience',
       description:
-        'Custom hydro-massage jet tubs designed for romantic couple therapy, anniversary celebrations, and deep stress release in Gomti Nagar.',
+        'Ask about current couple packages, room options and facility availability before booking.',
     },
   ];
 
@@ -60,7 +60,7 @@ export const WhyChooseUsSection: React.FC = () => {
             Why The Cloud Spa is Gomti Nagar’s Preferred Sanctuary
           </h2>
           <p className="text-base text-[#4A4E4B] leading-relaxed">
-            We combine ancient East Asian healing traditions with five-star luxury hospitality in Vivek Khand 4, Gomti Nagar. Every detail is curated for your absolute mental and physical rejuvenation.
+            Find listed massage and wellness services in Vivek Khand 4, Gomti Nagar. Review the options, prices and timings before contacting the front desk.
           </p>
         </div>
 
@@ -90,10 +90,10 @@ export const WhyChooseUsSection: React.FC = () => {
             <CheckCircle2 className="w-7 h-7 text-[#D4AF37] shrink-0 mt-1" />
             <div>
               <h4 className="text-lg font-serif-heading font-semibold text-[#FAF9F5]">
-                Strict Zero-Tolerance Safety & Privacy Policy
+                Professional Booking & Privacy
               </h4>
               <p className="text-sm text-[#D2D6D3] mt-1 max-w-2xl">
-                The Cloud Spa is a professional wellness center operating strictly under ethical, licensed, and transparent healthcare standards in Gomti Nagar, Lucknow.
+                We provide professional wellness services and handle booking enquiries through the website, phone and WhatsApp. Please share your preferences with the front desk.
               </p>
             </div>
           </div>
