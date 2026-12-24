@@ -21,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
       'Deep Tissue Massage Reservation',
       'The Cloud Spa Booking',
     ],
-    imageUrl: `${BUSINESS_DETAILS.url}/images/spa-placeholder.svg`,
+    imageUrl: `${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp`,
     type: 'website',
   });
 
@@ -39,7 +39,7 @@ export async function generateMetadata(): Promise<Metadata> {
       type: 'website',
       images: [
         {
-          url: `${BUSINESS_DETAILS.url}/images/spa-placeholder.svg`,
+          url: `${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp`,
           width: 1200,
           height: 630,
           alt: 'The Cloud Spa Online Booking & Reservation',
@@ -51,7 +51,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: meta.twitter.title,
       description: meta.twitter.description,
       images: [
-        `${BUSINESS_DETAILS.url}/images/spa-placeholder.svg`,
+        `${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp`,
       ],
     },
   };
