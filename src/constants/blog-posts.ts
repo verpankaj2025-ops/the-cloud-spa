@@ -25,7 +25,7 @@ tags: [
     updatedDate: '2026-02-01',
     readingTimeMinutes: 7,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Traditional Thai Massage & Assisted Stretching at The Cloud Spa Lucknow',
       caption: 'Certified Thai bodywork master applying passive yoga stretching along SEN energy pathways.',
     },
@@ -132,7 +132,7 @@ tags: [
     updatedDate: '2026-02-02',
     readingTimeMinutes: 6,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Comparing Thai Massage and Deep Tissue Massage at The Cloud Spa Lucknow',
       caption: 'Understanding the key differences between dry Thai bodywork and oil-based deep tissue friction.',
     },
@@ -214,7 +214,7 @@ tags: [
     updatedDate: '2026-02-03',
     readingTimeMinutes: 8,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Deep Tissue Massage targeting upper back strain for office workers in Gomti Nagar Lucknow',
       caption: 'Targeted deep muscle friction dissolving stubborn trapezius and rhomboid muscle knots.',
     },
@@ -291,7 +291,7 @@ tags: [
     updatedDate: '2026-02-04',
     readingTimeMinutes: 7,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Luxury interior lounge at The Cloud Spa in Gomti Nagar Lucknow',
       caption: 'The peaceful ambience and warm lighting at The Cloud Spa, Vivek Khand 4, Gomti Nagar.',
     },
@@ -373,7 +373,7 @@ tags: [
     updatedDate: '2026-02-05',
     readingTimeMinutes: 9,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Luxury wellness treatment sanctuary at The Cloud Spa Lucknow',
       caption: 'Sanitized treatment beds and serene interior atmosphere at The Cloud Spa Lucknow.',
     },
@@ -449,7 +449,7 @@ tags: [
     updatedDate: '2026-02-05',
     readingTimeMinutes: 6,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Therapeutic bodywork schedule guide at The Cloud Spa',
       caption: 'Customizing your massage routine based on physical strain and wellness objectives.',
     },
@@ -519,7 +519,7 @@ tags: [
     updatedDate: '2026-02-06',
     readingTimeMinutes: 8,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Luxury private couple spa suite for brides and grooms at The Cloud Spa Lucknow',
       caption: 'Romantic pre-wedding couple suite with jacuzzis and floral aromatics at The Cloud Spa Gomti Nagar.',
     },
@@ -589,7 +589,7 @@ tags: [
     updatedDate: '2026-02-06',
     readingTimeMinutes: 7,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Therapeutic bodywork for IT engineers and corporate staff in Lucknow',
       caption: 'Targeted myofascial decompression for corporate professionals working in Vibhuti Khand IT parks.',
     },
@@ -642,7 +642,7 @@ tags: [
     updatedDate: '2026-02-07',
     readingTimeMinutes: 7,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Postural recovery massage for medical professionals at The Cloud Spa Lucknow',
       caption: 'Revitalizing foot reflexology and leg decompression for doctors and surgeons.',
     },
@@ -695,7 +695,7 @@ tags: [
     updatedDate: '2026-02-07',
     readingTimeMinutes: 7,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Post-workout muscle recovery massage for gym enthusiasts',
       caption: 'Flushing metabolic waste and lengthening tight fascia after heavy strength workouts.',
     },
@@ -759,7 +759,7 @@ tags: [
     updatedDate: '2026-02-08',
     readingTimeMinutes: 6,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Aromatherapy essential oil preparation for luxury massage at The Cloud Spa',
       caption: '100% organic essential oils blended in cold-pressed sweet almond carrier oil.',
     },
@@ -831,7 +831,7 @@ tags: [
     updatedDate: '2026-02-08',
     readingTimeMinutes: 6,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Gentle Swedish massage effleurage strokes at The Cloud Spa Lucknow',
       caption: 'Classic Swedish massage long effleurage gliding strokes for deep relaxation.',
     },
@@ -905,7 +905,7 @@ tags: [
     updatedDate: '2026-02-08',
     readingTimeMinutes: 7,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Corporate wellness and stress relief therapy at The Cloud Spa Lucknow',
       caption: 'Executive stress recovery protocols designed for corporate leaders in Lucknow.',
     },
@@ -984,7 +984,7 @@ tags: [
   readingTimeMinutes: 6,
 
   featuredImage: {
-    src: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/spa/hero-spa.webp',
     alt: 'Weekend relaxation sanctuary at The Cloud Spa Lucknow',
     caption:
       'Escape weekend fatigue in serene, luxury surroundings at Vivek Khand 4, Gomti Nagar.',
@@ -1064,7 +1064,7 @@ tags: [
   readingTimeMinutes: 7,
 
   featuredImage: {
-    src: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/spa/hero-spa.webp',
     alt: 'Authentic Balinese massage palm pressure therapy at The Cloud Spa',
     caption:
       'Traditional Indonesian palm rolling and floral aromatherapy at The Cloud Spa Gomti Nagar.',
@@ -1139,7 +1139,7 @@ tags: [
     updatedDate: '2026-02-08',
     readingTimeMinutes: 7,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Volcanic basalt hot stone therapy session at The Cloud Spa Lucknow',
       caption: 'Warm volcanic stones placed along spinal energy centers for thermodynamic relaxation.',
     },
@@ -1213,7 +1213,7 @@ tags: [
     updatedDate: '2026-02-08',
     readingTimeMinutes: 6,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Luxury private couple spa suite with candles and romantic decor at The Cloud Spa',
       caption: 'Side-by-side couple massage sanctuary with private Jacuzzi at Vivek Khand 4, Gomti Nagar.',
     },
@@ -1266,7 +1266,7 @@ tags: [
     updatedDate: '2026-02-08',
     readingTimeMinutes: 6,
     featuredImage: {
-      src: 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
+      src: '/images/spa/hero-spa.webp',
       alt: 'Organic herbal body scrub preparation at The Cloud Spa Lucknow',
       caption: '100% natural herbal scrubs formulated for deep skin renewal.',
     },
@@ -1567,8 +1567,8 @@ ADDITIONAL_TOPICS.forEach((item, index) => {
     readingTimeMinutes: 5 + (index % 4),
     featuredImage: {
       src: index % 2 === 0
-        ? 'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80'
-        : 'https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=1200&q=80',
+        ? '/images/spa/hero-spa.webp'
+        : '/images/spa/hero-spa.webp',
       alt: `${item.title} at The Cloud Spa Lucknow`,
       caption: `Expert wellness protocol for ${item.title} at The Cloud Spa Vivek Khand 4, Gomti Nagar.`,
     },
