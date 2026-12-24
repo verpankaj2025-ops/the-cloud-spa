@@ -8,9 +8,9 @@ import { LocalBusinessInfo, TargetLocalitySEO } from '../types/spa';
 export const BUSINESS_DETAILS: LocalBusinessInfo = {
   name: 'The Cloud Spa & Wellness Center',
   legalName: 'The Cloud Spa & Wellness Center Private Limited',
-  tagline: "Lucknow's Premier Luxury Wellness Sanctuary",
+  tagline: 'Professional Spa & Wellness Services in Gomti Nagar, Lucknow',
   description:
-    'Experience luxury massages and wellness therapies in Gomti Nagar, Lucknow. Explore Thai, Balinese, Deep Tissue, Swedish and Couple Spa experiences.',
+    'The Cloud Spa offers Thai, Balinese, Deep Tissue, Swedish and Couple Spa experiences in Gomti Nagar, Lucknow, with appointment support and current availability shared by the front desk.',
   url: 'https://www.thecloudspa.in',
   email: 'info@thecloudspa.in',
   phone: '919455671995',
@@ -48,7 +48,7 @@ export const BUSINESS_DETAILS: LocalBusinessInfo = {
       displayHours: '11:00 AM – 8:00 PM (Open 7 Days a Week)',
     },
   ],
-  priceRange: '₹999 - ₹9,999',
+  priceRange: '₹1,499 - ₹5,999',
   paymentAccepted: [
     'Cash',
     'Credit Card',
