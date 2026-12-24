@@ -40,6 +40,7 @@ export async function generateMetadata({
   }
 
   const canonicalUrl = `${BUSINESS_DETAILS.url}/locations/${location.slug}`;
+  const shouldIndex = location.slug === 'gomti-nagar';
 
   const meta = buildPageMetadata({
   title: location.metaTitle,
@@ -57,11 +58,11 @@ export async function generateMetadata({
     keywords: meta.keywords,
 
     alternates: {
-      canonical: canonicalUrl,
+      canonical: shouldIndex ? canonicalUrl : `${BUSINESS_DETAILS.url}/locations/gomti-nagar`,
     },
 
     robots: {
-      index: true,
+      index: shouldIndex,
       follow: true,
       googleBot: {
         index: true,
