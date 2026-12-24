@@ -84,7 +84,7 @@ export function generateOrganizationSchema() {
     '@id': `${BUSINESS_DETAILS.url}/#organization`,
     name: BUSINESS_DETAILS.name,
     url: BUSINESS_DETAILS.url,
-    logo: `${BUSINESS_DETAILS.url}/images/spa-placeholder.svg`,
+    logo: `${BUSINESS_DETAILS.url}/images/logo/cloud-spa-logo.svg`,
     contactPoint: [
       {
         '@type': 'ContactPoint',
@@ -275,7 +275,7 @@ export function generateArticleSchema(post: {
       name: BUSINESS_DETAILS.name,
       logo: {
         '@type': 'ImageObject',
-        url: `${BUSINESS_DETAILS.url}/images/spa-placeholder.svg`,
+        url: `${BUSINESS_DETAILS.url}/images/logo/cloud-spa-logo.svg`,
       },
     },
   };
