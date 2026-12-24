@@ -96,7 +96,7 @@ export const FooterSection: React.FC = () => {
               Locate & Visit Us
             </h4>
             <p className="text-xs text-[#FAF9F5]/70 mb-4">
-              Landmark: Located near Brijwasi Bakery in Vivek Khand 4, Gomti Nagar. Free Valet Parking available.
+              Landmark: Near Brijwasi Bakery in Vivek Khand 4, Gomti Nagar. Contact the front desk for directions and parking guidance.
             </p>
 
             <a
@@ -111,7 +111,7 @@ export const FooterSection: React.FC = () => {
 
             <div className="p-3 bg-[#2C3A33] rounded-lg border border-[#C5A059]/20 flex items-center gap-2.5 text-xs text-[#FAF9F5]/90">
               <ShieldCheck className="w-5 h-5 text-[#25D366] shrink-0" />
-              <span>Certified Therapists & 100% Hygiene Assured</span>
+              <span>Professional wellness services — ask about current availability</span>
             </div>
           </div>
         </div>
