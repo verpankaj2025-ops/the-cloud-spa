@@ -4,6 +4,7 @@
  */
 
 import React from 'react';
+import Link from 'next/link';
 import { BookOpen, Calendar, Clock, ArrowRight, Sparkles } from 'lucide-react';
 import { LuxuryBadge } from '../ui/LuxuryBadge';
 
@@ -11,6 +12,7 @@ export const BlogPreviewSection: React.FC = () => {
   const articles = [
     {
       id: 'blog-1',
+      slug: 'benefits-of-thai-massage',
       title: 'Top 5 Health Benefits of Traditional Thai Massage in Lucknow',
       excerpt:
         'Discover how ancient dry yoga stretching releases spinal tightness, enhances joint flexibility, and relieves posture strain for desk professionals.',
@@ -21,6 +23,7 @@ export const BlogPreviewSection: React.FC = () => {
     },
     {
       id: 'blog-2',
+      slug: 'thai-massage-vs-deep-tissue-massage',
       title: 'Why Couple Spa Packages Are Lucknow’s Favorite Anniversary Gift',
       excerpt:
         'Explore what makes private VIP suites, hydrotherapy Jacuzzis, and synchronized aromatherapy massagers the ultimate romantic celebration.',
@@ -31,6 +34,7 @@ export const BlogPreviewSection: React.FC = () => {
     },
     {
       id: 'blog-3',
+      slug: 'deep-tissue-massage-for-office-workers',
       title: 'Deep Tissue vs. Swedish Massage: Which Therapy Do You Need?',
       excerpt:
         'Learn the key differences between fast muscle knot relief with deep fascial pressure versus gentle gliding relaxation for stress reduction.',
@@ -102,12 +106,12 @@ export const BlogPreviewSection: React.FC = () => {
               </div>
 
               <div className="p-6 pt-0">
-                <a
-                  href="#blog"
+                <Link
+                  href={`/blog/${article.slug}`}
                   className="inline-flex items-center gap-2 text-xs font-semibold text-[#2C3A33] hover:text-[#C5A059] transition-colors"
                 >
                   Read Full Article <ArrowRight className="w-3.5 h-3.5" />
-                </a>
+                </Link>
               </div>
             </article>
           ))}
