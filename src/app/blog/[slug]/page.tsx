@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
 import { BUSINESS_DETAILS } from '../../../constants/business';
+import { INDEXABLE_BLOG_SLUGS } from '../../../constants/seo-keywords';
 import {
   BLOG_POSTS,
   getBlogPostBySlug,
@@ -38,6 +39,7 @@ export async function generateMetadata({
 
   const canonicalPath = `/blog/${post.slug}`;
   const canonicalUrl = `${BUSINESS_DETAILS.url}${canonicalPath}`;
+  const shouldIndex = INDEXABLE_BLOG_SLUGS.includes(post.slug as (typeof INDEXABLE_BLOG_SLUGS)[number]);
 
   const featuredImageUrl = post.featuredImage.src.startsWith('http')
     ? post.featuredImage.src
@@ -59,11 +61,11 @@ export async function generateMetadata({
     keywords: meta.keywords,
 
     alternates: {
-      canonical: canonicalUrl,
+      canonical: shouldIndex ? canonicalUrl : `${BUSINESS_DETAILS.url}/blog`,
     },
 
     robots: {
-      index: true,
+      index: shouldIndex,
       follow: true,
       googleBot: {
         index: true,
