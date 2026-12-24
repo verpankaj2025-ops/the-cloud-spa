@@ -26,11 +26,11 @@ export const FinalCTASection: React.FC<FinalCTASectionProps> = ({ onOpenBooking 
         </LuxuryBadge>
 
         <h2 className="text-3xl sm:text-5xl font-serif-heading font-bold text-[#FAF9F5] leading-tight">
-          Ready to Experience Lucknow’s Highest Rated Luxury Spa?
+          Ready to Plan Your Wellness Session in Gomti Nagar?
         </h2>
 
         <p className="text-base sm:text-lg text-[#D2D6D3] max-w-2xl mx-auto leading-relaxed">
-          Book your session today in Gomti Nagar, Vivek Khand 4. Certified therapists, 100% organic oils, private acoustic suites, and instant confirmation.
+          Book your preferred service in Gomti Nagar, Vivek Khand 4. Call or WhatsApp to ask about current slots, services and facilities.
         </p>
 
         {/* Action Buttons */}
@@ -70,7 +70,7 @@ export const FinalCTASection: React.FC<FinalCTASectionProps> = ({ onOpenBooking 
           <span>•</span>
           <span>Open Daily: 11 AM - 8 PM</span>
           <span>•</span>
-          <span>Instant Confirmation</span>
+          <span>Availability confirmed by the front desk</span>
         </div>
       </div>
     </section>
