@@ -1,94 +1,93 @@
 /**
- * Primary & Secondary Target Keywords Matrix for Local SEO
- * City: Lucknow | Primary Locality: Gomti Nagar
- *
- * Homepage-focused keyword clusters are aligned to current search intent:
- * commercial, local, "near me", service, and neighborhood discovery.
+ * Search-intent matrix for The Cloud Spa.
+ * These phrases are used for page planning and direct-answer content; Google does not
+ * use the legacy meta-keywords tag as a ranking signal.
  */
 
 export const SEO_KEYWORD_CLUSTERS = {
   primaryLocalKeywords: [
-    'Spa in Gomti Nagar',
-    'Best Spa in Gomti Nagar',
-    'Spa in Lucknow',
-    'Best Spa in Lucknow',
-    'Spa near me Lucknow',
-    'Spa near me Gomti Nagar',
-    'Massage Center Gomti Nagar',
-    'Luxury Spa Lucknow',
-    'Thai Massage Lucknow',
-    'Deep Tissue Massage Lucknow',
-    'Balinese Massage Lucknow',
-    'Couple Spa Lucknow',
-    'Wellness Center Lucknow',
-    'Full Body Massage Gomti Nagar',
+    'spa in Gomti Nagar Lucknow',
+    'massage center in Gomti Nagar Lucknow',
+    'spa near Brijwasi Bakery',
+    'spa in Vivek Khand 4',
+    'spa near Patrakarpuram',
+    'spa near me Gomti Nagar',
   ],
 
-  secondaryLocationKeywords: [
-    'Spa near Brijwasi Bakery Gomti Nagar',
-    'Spa in Vivek Khand 4 Gomti Nagar',
-    'Spa in Vivek Khand Gomti Nagar',
-    'Massage Parlour Patrakarpuram Lucknow',
-    'Full Body Massage Gomti Nagar Lucknow',
-    'Body Spa near Vibhuti Khand',
-    'Spa Center near High Court Lucknow',
-    'Best Body Massage in Gomti Nagar Extension',
-    'Luxury Spa near Riverside Mall Lucknow',
-    'Spa near me Gomti Nagar Lucknow',
-    'Massage near me Gomti Nagar',
-    'Massage Center in Gomti Nagar Lucknow',
-    'Full Body Massage near me Lucknow',
+  serviceIntentKeywords: [
+    'Thai massage Gomti Nagar',
+    'deep tissue massage Gomti Nagar',
+    'Balinese massage Gomti Nagar',
+    'Swedish massage Gomti Nagar',
+    'full body massage Gomti Nagar',
+    'couple spa Gomti Nagar',
+    'Jacuzzi spa Gomti Nagar',
+    'body scrub Gomti Nagar',
   ],
 
-  serviceSpecificKeywords: [
-    'Couple Spa Suite Lucknow',
-    'Aromatherapy Massage Gomti Nagar',
-    'Dry Thai Stretch Massage Lucknow',
-    'Pain Relief Deep Tissue Therapy Lucknow',
-    'Hydrotherapy Jacuzzi Spa Lucknow',
-    'Female Therapist Spa Gomti Nagar',
+  supportingLocalKeywords: [
+    'spa near Vibhuti Khand',
+    'spa near Vipul Khand',
+    'massage near Indira Nagar Lucknow',
+    'spa near Hazratganj Lucknow',
+    'spa near Riverside Mall Lucknow',
+    'wellness center Gomti Nagar',
+  ],
+
+  researchKeywords: [
+    'Thai massage vs deep tissue massage',
+    'which massage is good for desk stiffness',
+    'what to expect during a spa appointment',
+    'how to choose a massage duration',
+    'spa preparation and aftercare',
   ],
 
   faqSchemaQuestions: [
     {
-      question: 'Where is The Cloud Spa located in Gomti Nagar, Lucknow?',
+      question: 'Where is The Cloud Spa located?',
       answer:
-        'The Cloud Spa & Wellness Center is located at 4/526, Vivek Khand 4, Gomti Nagar, Lucknow, near Brijwasi Bakery. The location is accessible from nearby areas including Patrakarpuram, Vibhuti Khand, Vivek Khand and Indira Nagar.',
+        'The Cloud Spa & Wellness Center is located at 4/526 Vivek Khand 4, Gomti Nagar, Lucknow, near Brijwasi Bakery. Call or WhatsApp before visiting to confirm the route and current availability.',
     },
     {
-      question: 'Is The Cloud Spa a massage center in Gomti Nagar?',
+      question: 'What massage services are available in Gomti Nagar?',
       answer:
-        'Yes. The Cloud Spa is a professional spa and massage center in Gomti Nagar offering Thai Massage, Deep Tissue Massage, Balinese Massage, Full Body Massage, aromatherapy and selected couple wellness experiences.',
+        'The Cloud Spa lists Thai, Balinese, Deep Tissue, Swedish, Full Body Massage, Couple Spa and selected wellness facilities. Availability and duration should be confirmed with the front desk.',
     },
     {
-      question: 'Is there a spa near me in Gomti Nagar, Lucknow?',
+      question: 'What is the opening time?',
       answer:
-        'The Cloud Spa is located in Vivek Khand 4, Gomti Nagar, near Brijwasi Bakery and close to Patrakarpuram. Guests can use the official address or contact the spa for directions before visiting.',
+        'The Cloud Spa is open daily from 11:00 AM to 8:00 PM. Appointment availability can vary by day and treatment.',
     },
     {
-      question: 'Do you offer Full Body Massage in Gomti Nagar, Lucknow?',
+      question: 'How can I book an appointment?',
       answer:
-        'Yes. Guests can choose from professionally guided Full Body Massage and other wellness therapies based on comfort preferences, treatment style and individual relaxation or recovery goals.',
+        'Call +91 94556 71995, use the WhatsApp booking link, or submit the appointment form on the website. Share your preferred service, duration and visit time.',
     },
     {
-      question: 'What are the opening hours of The Cloud Spa Gomti Nagar?',
+      question: 'Which massage should I choose for everyday stiffness?',
       answer:
-        'The Cloud Spa & Wellness Center is open 7 days a week from 11:00 AM to 8:00 PM.',
-    },
-    {
-      question: 'What massage services are available at The Cloud Spa in Lucknow?',
-      answer:
-        'The Cloud Spa offers Thai Massage, Balinese Massage, Deep Tissue Massage, Swedish Massage, Full Body Massage and selected Couple Spa experiences, subject to current availability.',
-    },
-    {
-      question: 'Do you offer private Couple Spa packages with Jacuzzi in Lucknow?',
-      answer:
-        'Yes. The Cloud Spa offers private couple wellness experiences with synchronized treatments and selected spa facilities, subject to availability and the package booked.',
-    },
-    {
-      question: 'How do I book an appointment at The Cloud Spa in Lucknow?',
-      answer:
-        'You can call or WhatsApp The Cloud Spa directly at +91 94556 71995 or book online through the official website.',
+        'Thai Massage may suit guests looking for assisted stretching, while Deep Tissue Massage is intended for a firmer, targeted experience. Discuss comfort, injuries and expectations with the spa team before booking.',
     },
   ],
-};
+} as const;
+
+/**
+ * Keep only pages with clear local, service or practical wellness intent in the index.
+ * Other legacy articles remain available only after direct navigation while their content is reviewed.
+ */
+export const INDEXABLE_BLOG_SLUGS = [
+  'benefits-of-thai-massage',
+  'thai-massage-vs-deep-tissue-massage',
+  'deep-tissue-massage-for-office-workers',
+  'how-often-should-you-get-a-massage',
+  'spa-before-wedding',
+  'massage-for-it-professionals',
+  'massage-after-gym',
+  'benefits-of-aromatherapy',
+  'swedish-massage-guide',
+  'weekend-relaxation-guide',
+  'couple-spa-date-ideas-lucknow',
+  'body-scrub-and-exfoliation-guide',
+  'vip-spa-etiquette-guide',
+  'customizing-your-massage-pressure',
+] as const;
