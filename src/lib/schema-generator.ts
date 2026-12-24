@@ -50,6 +50,8 @@ export function generateLocalBusinessSchema() {
       opens: hours.opens,
       closes: hours.closes,
     })),
+    hasMap: BUSINESS_DETAILS.social.googleBusiness,
+    serviceType: ['Day spa', 'Massage therapy', 'Wellness services'],
     sameAs: [BUSINESS_DETAILS.social.instagram, BUSINESS_DETAILS.social.facebook].filter(Boolean),
     areaServed: BUSINESS_DETAILS.areaServed.map((area) => ({
       '@type': 'AdministrativeArea',
@@ -81,7 +83,6 @@ export function generateOrganizationSchema() {
     '@type': 'Organization',
     '@id': `${BUSINESS_DETAILS.url}/#organization`,
     name: BUSINESS_DETAILS.name,
-    legalName: BUSINESS_DETAILS.legalName,
     url: BUSINESS_DETAILS.url,
     logo: `${BUSINESS_DETAILS.url}/images/spa-placeholder.svg`,
     contactPoint: [
