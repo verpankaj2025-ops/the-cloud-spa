@@ -35,14 +35,13 @@ export function buildPageMetadata({
     : `${title} | The Cloud Spa & Wellness Center Lucknow`;
 
   const defaultKeywords = [
-    'Spa in Gomti Nagar',
-    'Best Spa in Gomti Nagar',
-    'Spa in Lucknow',
-    'Massage Center Gomti Nagar',
-    'Luxury Spa Lucknow',
-    'Thai Massage Lucknow',
-    'Deep Tissue Massage Lucknow',
-    'Couple Spa Lucknow',
+    'Spa in Gomti Nagar Lucknow',
+    'Massage Center in Gomti Nagar Lucknow',
+    'Spa near Brijwasi Bakery',
+    'Spa in Vivek Khand 4',
+    'Thai Massage Gomti Nagar',
+    'Deep Tissue Massage Gomti Nagar',
+    'Couple Spa Gomti Nagar',
   ];
 
   const mergedKeywords = Array.from(
