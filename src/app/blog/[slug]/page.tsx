@@ -61,14 +61,14 @@ export async function generateMetadata({
     keywords: meta.keywords,
 
     alternates: {
-      canonical: shouldIndex ? canonicalUrl : `${BUSINESS_DETAILS.url}/blog`,
+      canonical: canonicalUrl,
     },
 
     robots: {
       index: shouldIndex,
       follow: true,
       googleBot: {
-        index: true,
+        index: shouldIndex,
         follow: true,
         'max-image-preview': 'large',
         'max-snippet': -1,
