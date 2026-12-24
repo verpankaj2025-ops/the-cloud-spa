@@ -17,7 +17,6 @@ export function generateLocalBusinessSchema() {
     '@type': ['DaySpa', 'HealthAndBeautyBusiness', 'LocalBusiness'],
     '@id': `${BUSINESS_DETAILS.url}/#localbusiness`,
     name: BUSINESS_DETAILS.name,
-    legalName: BUSINESS_DETAILS.legalName,
     alternateName: 'The Cloud Spa Lucknow',
     description: BUSINESS_DETAILS.description,
     url: BUSINESS_DETAILS.url,
