@@ -84,7 +84,7 @@ export function LocationsHubClientPage() {
                 </h1>
 
                 <p className="text-base sm:text-lg text-[#FAF9F5]/85 leading-relaxed font-light max-w-2xl">
-                  Discover The Cloud Spa’s five-star wellness sanctuary. Headquartered at Vivek Khand 4, Gomti Nagar, we serve 11 prime localities across Lucknow with authentic Thai stretch therapy, deep tissue massage, and VIP couple spa suites.
+                  The Cloud Spa is located at Vivek Khand 4, Gomti Nagar. We welcome guests from nearby Lucknow areas for Thai, Deep Tissue, Balinese, Swedish and Couple Spa experiences, subject to current availability.
                 </p>
 
                 {/* Quick Trust Bar */}
@@ -254,7 +254,7 @@ export function LocationsHubClientPage() {
                 Enterprise Local SEO Engine
               </LuxuryBadge>
               <h2 className="text-3xl font-serif font-bold text-[#1E2522]">
-                Lucknow’s Most Trusted Wellness & Massage Destination
+                A Local Spa & Wellness Center in Gomti Nagar
               </h2>
               <p className="text-sm text-[#2C3A33]/80 max-w-2xl mx-auto">
                 Connecting corporate professionals, local residents, shopping enthusiasts, and luxury seekers directly to experienced bodywork specialists in Gomti Nagar.
@@ -270,16 +270,16 @@ export function LocationsHubClientPage() {
                   The Cloud Spa was strategically established in Vivek Khand 4, Gomti Nagar—right opposite Brijwasi Bakery and 200 meters from Patrakarpuram Crossing. This location places our luxury spa center at the geometric center of Lucknow’s most vibrant residential and commercial corridors.
                 </p>
                 <p>
-                  Whether traveling from Vibhuti Khand corporate IT parks, Hazratganj via Lohia Path, or Sushant Golf City via Shaheed Path Expressway, our facility offers instant accessibility with zero traffic hassle and free valet parking.
+                  Guests visiting from Vibhuti Khand, Hazratganj or Sushant Golf City can check the route and parking guidance before travelling. Travel time varies with traffic.
                 </p>
               </div>
 
               <div className="bg-white p-6 rounded-2xl border border-[#2C3A33]/10 space-y-3">
                 <h3 className="font-serif font-bold text-lg text-[#1E2522]">
-                  Uncompromising Hygiene & Certified Expertise
+                  Comfort, Cleanliness & Appointment Support
                 </h3>
                 <p>
-                  We maintain strict international spa hygiene standards. Every private therapy suite undergoes thorough sanitization between appointments, utilizing medical-grade air purifiers, freshly laundered 100% cotton linens, and disposable therapy garments.
+                  Rooms and linens are prepared for appointments. Ask the front desk about current hygiene and facility arrangements before booking.
                 </p>
                 <p>
                   All our male and female therapists hold formal certifications in traditional Wat Pho Thai bodywork, Balinese pressure point techniques, and deep tissue myofascial release, ensuring safe, effective, and deeply satisfying treatment.
@@ -298,7 +298,7 @@ export function LocationsHubClientPage() {
                   Navigation & Driving Access
                 </LuxuryBadge>
                 <h2 className="text-2xl sm:text-3xl font-serif font-bold">
-                  Visit Our Flagship Spa Center in Gomti Nagar
+                  Visit The Cloud Spa in Gomti Nagar
                 </h2>
                 <div className="space-y-2 text-xs sm:text-sm text-[#FAF9F5]/85">
                   <p className="flex items-start gap-2">
@@ -311,7 +311,7 @@ export function LocationsHubClientPage() {
                   </p>
                   <p className="flex items-start gap-2">
                     <Car className="w-4 h-4 text-[#C5A059] shrink-0 mt-0.5" />
-                    <span><strong>Parking:</strong> Free Reserved Parking & Complimentary Valet Assistance</span>
+                    <span><strong>Parking:</strong> Ask the front desk about current parking assistance</span>
                   </p>
                 </div>
 
@@ -376,7 +376,7 @@ export function LocationsHubClientPage() {
               },
               {
                 q: 'Is parking available when coming from other localities?',
-                a: 'Yes! We provide complimentary reserved parking and valet assistance for all our spa guests right outside our building.',
+                a: 'Parking guidance can vary by day. Please call before visiting so the front desk can confirm the current arrangement.',
               },
               {
                 q: 'How do I book an appointment if I am traveling from Hazratganj or Sushant Golf City?',
