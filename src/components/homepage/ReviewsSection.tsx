@@ -71,7 +71,7 @@ export const ReviewsSection: React.FC = () => {
 
           <div className="bg-[#FAF9F5] p-6 rounded-2xl border border-[#E2DDD3] space-y-3 shadow-sm">
             <div className="w-10 h-10 rounded-xl bg-[#2C3A33] text-[#D4AF37] flex items-center justify-center font-bold">
-              <Star className="w-5 h-5" />
+              <ShieldCheck className="w-5 h-5" />
             </div>
             <h3 className="text-lg font-serif-heading font-bold text-[#1A1C1A]">Private VIP Suites</h3>
             <p className="text-xs text-[#525854] leading-relaxed">
