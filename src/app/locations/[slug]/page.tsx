@@ -21,7 +21,7 @@ interface PageProps {
 }
 
 const LOCATION_IMAGE =
-  'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80';
+  '${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp';
 
 export async function generateStaticParams() {
   return LUCKNOW_LOCATIONS.map((location) => ({
@@ -58,14 +58,14 @@ export async function generateMetadata({
     keywords: meta.keywords,
 
     alternates: {
-      canonical: shouldIndex ? canonicalUrl : `${BUSINESS_DETAILS.url}/locations/gomti-nagar`,
+      canonical: canonicalUrl,
     },
 
     robots: {
       index: shouldIndex,
       follow: true,
       googleBot: {
-        index: true,
+        index: shouldIndex,
         follow: true,
         'max-image-preview': 'large',
         'max-snippet': -1,
