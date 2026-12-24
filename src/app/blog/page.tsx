@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { BUSINESS_DETAILS } from '../../constants/business';
 import { BLOG_POSTS } from '../../constants/blog-posts';
+import { INDEXABLE_BLOG_SLUGS } from '../../constants/seo-keywords';
 import { buildPageMetadata } from '../../lib/metadata-builder';
 import {
   generateBreadcrumbSchema,
@@ -12,7 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const meta = buildPageMetadata({
     title: 'Wellness & Spa Blog | Thai Massage, Deep Tissue & Stress Relief Guides Lucknow',
     description:
-      'Explore 50+ expert wellness guides on Traditional Thai massage, Deep Tissue muscle recovery, corporate stress relief, couple spa rituals, and health tips at The Cloud Spa Lucknow.',
+      'Explore practical wellness guides on Thai massage, Deep Tissue massage, spa preparation, couple wellness and relaxation choices at The Cloud Spa in Gomti Nagar, Lucknow.',
     path: '/blog',
     keywords: [
       'Lucknow Spa Blog',
@@ -66,14 +67,16 @@ export default function BlogIndexPage() {
     { name: 'Blog', url: '/blog', position: 2 },
   ]);
 
+  const indexablePosts = BLOG_POSTS.filter((post) => INDEXABLE_BLOG_SLUGS.includes(post.slug as (typeof INDEXABLE_BLOG_SLUGS)[number]));
+
   const itemListSchema = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     '@id': `${BUSINESS_DETAILS.url}/blog/#itemlist`,
     name: 'The Cloud Spa Wellness & Massage Science Articles',
     description: 'Expert guides on Thai massage, deep tissue therapy, and wellness',
-    numberOfItems: BLOG_POSTS.length,
-    itemListElement: BLOG_POSTS.map((post, idx) => ({
+    numberOfItems: indexablePosts.length,
+    itemListElement: indexablePosts.map((post, idx) => ({
       '@type': 'ListItem',
       position: idx + 1,
       name: post.title,
