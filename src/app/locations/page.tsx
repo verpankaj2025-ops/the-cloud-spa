@@ -11,19 +11,17 @@ import { LocationsHubClientPage } from '../../components/locations/LocationsHubC
 
 export async function generateMetadata(): Promise<Metadata> {
   const meta = buildPageMetadata({
-    title: 'Luxury Spa Locations in Lucknow | Gomti Nagar & Surrounding Zones | The Cloud Spa',
+    title: 'Spa in Gomti Nagar & Nearby Lucknow Areas | The Cloud Spa',
     description:
-      'Explore luxury spa services across 11 key localities in Lucknow. Headquartered in Vivek Khand 4, Gomti Nagar. Authentic Thai, Deep Tissue, Balinese & Couple Spa near Vibhuti Khand, Hazratganj, Indira Nagar, Sushant Golf City. Call 9455671995.',
+      'The Cloud Spa is located in Vivek Khand 4, Gomti Nagar, and welcomes guests from nearby Lucknow areas. Check directions, services, hours and appointment availability before visiting.',
     path: '/locations',
     keywords: [
-      'Spa Locations Lucknow',
-      'Spa in Gomti Nagar',
-      'Spa near Vibhuti Khand',
-      'Spa near Hazratganj Lucknow',
-      'Spa near Indira Nagar Lucknow',
-      'Spa near Sushant Golf City',
-      'Massage Center Lucknow Directory',
-      'Best Spa in Lucknow Locations',
+      'Spa in Gomti Nagar Lucknow',
+      'Spa near Brijwasi Bakery',
+      'Spa in Vivek Khand 4',
+      'Massage Center Gomti Nagar',
+      'Spa near Patrakarpuram',
+      'Wellness Center Gomti Nagar',
     ],
     imageUrl:
       'https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80',
@@ -80,8 +78,8 @@ export default function LocationsHubPage() {
     '@id': `${BUSINESS_DETAILS.url}/locations/#itemlist`,
     name: 'The Cloud Spa Locations Directory Lucknow',
     description: 'Luxury spa service coverage areas across Lucknow',
-    numberOfItems: LUCKNOW_LOCATIONS.length,
-    itemListElement: LUCKNOW_LOCATIONS.map((loc, idx) => ({
+    numberOfItems: 1,
+    itemListElement: LUCKNOW_LOCATIONS.filter((loc) => loc.slug === 'gomti-nagar').map((loc, idx) => ({
       '@type': 'ListItem',
       position: idx + 1,
       name: `Luxury Spa Service in ${loc.name}, Lucknow`,
