@@ -21,7 +21,7 @@ interface PageProps {
 }
 
 const LOCATION_IMAGE =
-  '${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp';
+  `${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp`;
 
 export async function generateStaticParams() {
   return LUCKNOW_LOCATIONS.map((location) => ({
