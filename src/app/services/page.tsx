@@ -10,9 +10,9 @@ import { ServicesDirectoryClient } from '../../components/services/ServicesDirec
 
 export async function generateMetadata(): Promise<Metadata> {
   const meta = buildPageMetadata({
-    title: 'Luxury Spa Treatments & Therapies Catalog in Gomti Nagar, Lucknow',
+    title: 'Spa Services in Gomti Nagar, Lucknow | The Cloud Spa',
     description:
-      'Explore all luxury spa treatments at The Cloud Spa Lucknow. Thai, Balinese, Deep Tissue, Swedish Massages, Couple Spa Packages, Jacuzzi & Steam Baths in Gomti Nagar. Call 9455671995.',
+      'Compare Thai, Balinese, Deep Tissue, Swedish, Couple Spa and selected wellness services at The Cloud Spa in Gomti Nagar, Lucknow. Call to confirm current pricing and availability.',
     path: '/services',
     keywords: [
       'Spa Treatments Lucknow',
