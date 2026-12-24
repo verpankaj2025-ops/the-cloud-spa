@@ -25,7 +25,7 @@ export async function generateMetadata(): Promise<Metadata> {
       'Desk Strain Bodywork Guide',
     ],
     imageUrl:
-      '${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp',
+      `${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp`,
     type: 'website',
   });
 
@@ -43,7 +43,7 @@ export async function generateMetadata(): Promise<Metadata> {
       type: 'website',
       images: [
         {
-          url: '${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp',
+          url: `${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp`,
           width: 1200,
           height: 630,
           alt: 'The Cloud Spa Wellness Journal & Article Directory',
@@ -55,7 +55,7 @@ export async function generateMetadata(): Promise<Metadata> {
       title: meta.twitter.title,
       description: meta.twitter.description,
       images: [
-        '${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp',
+        `${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp`,
       ],
     },
   };
