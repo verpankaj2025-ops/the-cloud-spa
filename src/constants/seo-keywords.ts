@@ -69,7 +69,7 @@ export const SEO_KEYWORD_CLUSTERS = {
         'Thai Massage may suit guests looking for assisted stretching, while Deep Tissue Massage is intended for a firmer, targeted experience. Discuss comfort, injuries and expectations with the spa team before booking.',
     },
   ],
-} as const;
+};
 
 /**
  * Keep only pages with clear local, service or practical wellness intent in the index.
@@ -90,4 +90,4 @@ export const INDEXABLE_BLOG_SLUGS = [
   'body-scrub-and-exfoliation-guide',
   'vip-spa-etiquette-guide',
   'customizing-your-massage-pressure',
-] as const;
+];
