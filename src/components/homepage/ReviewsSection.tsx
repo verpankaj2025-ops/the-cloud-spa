@@ -4,7 +4,7 @@
  */
 
 import React from 'react';
-import { Star, ShieldCheck, Sparkles, MapPin } from 'lucide-react';
+import { ShieldCheck, Sparkles, MapPin } from 'lucide-react';
 import { LuxuryBadge } from '../ui/LuxuryBadge';
 import { BUSINESS_DETAILS } from '../../constants/business';
 
@@ -29,15 +29,10 @@ export const ReviewsSection: React.FC = () => {
           <div className="flex flex-col sm:flex-row items-center gap-6 bg-[#1E2522] p-6 rounded-2xl border border-white/10 shrink-0">
             <div className="text-center">
               <div className="text-2xl font-bold font-serif-heading text-[#D4AF37]">
-                Google Maps
-              </div>
-              <div className="flex items-center justify-center gap-1 text-[#D4AF37] my-1">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-4 h-4 fill-current" />
-                ))}
+                Google Business Profile
               </div>
               <div className="text-xs text-[#A3A8A5]">
-                Vivek Khand 4, Gomti Nagar
+                Address, directions and current business information
               </div>
             </div>
 
@@ -60,7 +55,7 @@ export const ReviewsSection: React.FC = () => {
             </div>
             <h3 className="text-lg font-serif-heading font-bold text-[#1A1C1A]">Sanitized Suites</h3>
             <p className="text-xs text-[#525854] leading-relaxed">
-              Every suite undergoes complete UV sanitization, fresh linen changes, and climate control prep before every session.
+              Rooms and linens are prepared for each appointment. Ask the team about current hygiene and facility arrangements.
             </p>
           </div>
 
@@ -70,7 +65,7 @@ export const ReviewsSection: React.FC = () => {
             </div>
             <h3 className="text-lg font-serif-heading font-bold text-[#1A1C1A]">Experienced Staff</h3>
             <p className="text-xs text-[#525854] leading-relaxed">
-              Our team consists of experienced wellness professionals trained in Thai, Balinese, Swedish, and Deep Tissue modalities.
+              Our team provides Thai, Balinese, Swedish and Deep Tissue wellness services. Ask about therapist availability when booking.
             </p>
           </div>
 
@@ -80,7 +75,7 @@ export const ReviewsSection: React.FC = () => {
             </div>
             <h3 className="text-lg font-serif-heading font-bold text-[#1A1C1A]">Private VIP Suites</h3>
             <p className="text-xs text-[#525854] leading-relaxed">
-              Soundproof therapy rooms equipped with private attached showers, Jacuzzi amenities, and calming mood lighting.
+              Private wellness rooms and selected spa facilities are available subject to the package and current availability.
             </p>
           </div>
 
@@ -90,7 +85,7 @@ export const ReviewsSection: React.FC = () => {
             </div>
             <h3 className="text-lg font-serif-heading font-bold text-[#1A1C1A]">Prime Location</h3>
             <p className="text-xs text-[#525854] leading-relaxed">
-              Situated in Vivek Khand 4 near Brijwasi Bakery, easily accessible with dedicated valet parking for guests.
+              Situated in Vivek Khand 4 near Brijwasi Bakery. Call or WhatsApp for directions and parking guidance.
             </p>
           </div>
         </div>
