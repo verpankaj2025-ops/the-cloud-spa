@@ -16,6 +16,33 @@ interface BuildMetadataParams {
   geoPlacename?: string;
 }
 
+function limitMetaDescription(description: string): string {
+  const normalized = description.replace(/\s+/g, ' ').trim();
+  if (normalized.length <= 155) return normalized;
+
+  const shortened = normalized.slice(0, 152).replace(/\s+\S*$/, '').trim();
+  return `${shortened}...`;
+}
+
+function buildCompactTitle(title: string): string {
+  const withoutLegacyBrand = title
+    .replace(/\s*\|\s*The Cloud Spa & Wellness Center Lucknow/gi, '')
+    .replace(/\s*\|\s*The Cloud Spa/gi, '')
+    .trim();
+  const brandSuffix = ' | The Cloud Spa';
+  const maxBaseLength = 60 - brandSuffix.length;
+
+  if (withoutLegacyBrand.length <= maxBaseLength) {
+    return `${withoutLegacyBrand}${brandSuffix}`;
+  }
+
+  const shortened = withoutLegacyBrand
+    .slice(0, maxBaseLength - 3)
+    .replace(/\s+\S*$/, '')
+    .trim();
+  return `${shortened}...${brandSuffix}`;
+}
+
 export function buildPageMetadata({
   title,
   description,
@@ -30,9 +57,8 @@ export function buildPageMetadata({
     BUSINESS_DETAILS.url
   ).toString();
 
-  const fullTitle = title.includes('The Cloud Spa')
-    ? title
-    : `${title} | The Cloud Spa`;
+  const fullTitle = buildCompactTitle(title);
+  const compactDescription = limitMetaDescription(description);
 
   const defaultKeywords = [
     'Spa in Gomti Nagar Lucknow',
@@ -50,14 +76,14 @@ export function buildPageMetadata({
 
   return {
     title: fullTitle,
-    description,
+    description: compactDescription,
     canonicalUrl,
 
     keywords: mergedKeywords,
 
     openGraph: {
       title: fullTitle,
-      description,
+      description: compactDescription,
       url: canonicalUrl,
       type,
       images: [
@@ -73,7 +99,7 @@ export function buildPageMetadata({
     twitter: {
       card: 'summary_large_image',
       title: fullTitle,
-      description,
+      description: compactDescription,
       images: [imageUrl],
     },
 
