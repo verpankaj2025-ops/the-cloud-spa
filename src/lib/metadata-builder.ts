@@ -32,7 +32,7 @@ export function buildPageMetadata({
 
   const fullTitle = title.includes('The Cloud Spa')
     ? title
-    : `${title} | The Cloud Spa & Wellness Center Lucknow`;
+    : `${title} | The Cloud Spa`;
 
   const defaultKeywords = [
     'Spa in Gomti Nagar Lucknow',
