@@ -6,6 +6,7 @@
  */
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import {
   Clock,
@@ -136,9 +137,11 @@ export function BlogDetailClientPage({ post }: BlogDetailClientPageProps) {
             {/* AUTHOR EEAT SNAPSHOT & SHARE BAR */}
             <div className="flex flex-wrap items-center justify-between gap-4 pt-6 border-t border-[#C5A059]/20">
               <div className="flex items-center gap-3">
-                <img
+                <Image
                   src={post.author.avatar}
                   alt={post.author.name}
+                  width={44}
+                  height={44}
                   className="w-11 h-11 rounded-full object-cover border-2 border-[#C5A059]"
                 />
                 <div>
@@ -186,9 +189,12 @@ export function BlogDetailClientPage({ post }: BlogDetailClientPageProps) {
             <div className="lg:col-span-8 space-y-10">
               {/* FEATURED IMAGE */}
               <div className="bg-white rounded-3xl overflow-hidden border border-[#2C3A33]/10 shadow-sm space-y-2">
-                <img
+                <Image
                   src={post.featuredImage.src}
                   alt={post.featuredImage.alt}
+                  width={1200}
+                  height={630}
+                  sizes="(max-width: 1024px) 100vw, 66vw"
                   className="w-full h-auto max-h-[450px] object-cover"
                 />
                 {post.featuredImage.caption && (
@@ -276,9 +282,11 @@ export function BlogDetailClientPage({ post }: BlogDetailClientPageProps) {
                 </span>
 
                 <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5">
-                  <img
+                  <Image
                     src={post.author.avatar}
                     alt={post.author.name}
+                    width={80}
+                    height={80}
                     className="w-20 h-20 rounded-2xl object-cover border-2 border-[#C5A059] shrink-0"
                   />
                   <div className="space-y-1.5">
