@@ -89,11 +89,11 @@ export const BlogPreviewSection: React.FC = () => {
                 <div className="p-6 space-y-3">
                   <div className="flex items-center gap-4 text-[11px] text-[#767B78]">
                     <span className="flex items-center gap-1">
-                      <Calendar className="w-3.5 h-3.5 text-[#C5A059]" />
+                    <Calendar className="w-3.5 h-3.5 text-[#8A6A25]" />
                       {article.date}
                     </span>
                     <span className="flex items-center gap-1">
-                      <Clock className="w-3.5 h-3.5 text-[#C5A059]" />
+                    <Clock className="w-3.5 h-3.5 text-[#8A6A25]" />
                       {article.readTime}
                     </span>
                   </div>
@@ -111,7 +111,7 @@ export const BlogPreviewSection: React.FC = () => {
               <div className="p-6 pt-0">
                 <Link
                   href={`/blog/${article.slug}`}
-                  className="inline-flex items-center gap-2 text-xs font-semibold text-[#2C3A33] hover:text-[#C5A059] transition-colors"
+                  className="inline-flex items-center gap-2 text-xs font-semibold text-[#2C3A33] hover:text-[#8A6A25] transition-colors"
                 >
                   Read Full Article <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
