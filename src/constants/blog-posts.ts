@@ -571,7 +571,7 @@ tags: [
     metaTitle:
         'Massage for IT Professionals in Lucknow | Tech & Desk Stress Relief',
     metaDescription:
-        'Massage and wellness tips for IT professionals in Lucknow dealing with neck, shoulder, wrist and back tension from long hours at a desk in Vibhuti Khand and Gomti Nagar.',
+        'Massage and wellness tips for IT professionals in Lucknow with neck, shoulder and back tension from long desk hours in Gomti Nagar.',
     excerpt: 'Software developers and IT managers face unique physical strain. Learn how targeted bodywork addresses carpal tunnel discomfort, thoracic tightness, and mental fatigue.',
     category: 'Corporate Wellness',
     tags: [
