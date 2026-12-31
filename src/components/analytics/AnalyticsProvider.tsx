@@ -107,7 +107,7 @@ export function AnalyticsProvider({ children }: { children?: React.ReactNode }) 
       {gtmId && (
         <Script
           id="gtm-init"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `
               (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -124,7 +124,7 @@ export function AnalyticsProvider({ children }: { children?: React.ReactNode }) 
       {pixelId && (
         <Script
           id="meta-pixel-init"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `
               !function(f,b,e,v,n,t,s)
