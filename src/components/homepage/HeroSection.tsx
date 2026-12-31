@@ -32,10 +32,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenBooking }) => {
         <Image
           src="/images/spa/hero-spa.webp"
           alt="Luxury spa interior in Gomti Nagar, Lucknow"
-          fill
+          width={1600}
+          height={1000}
           priority
           sizes="100vw"
-          className="object-cover object-center opacity-25 scale-105 filter brightness-75"
+          className="absolute inset-0 h-full w-full object-cover object-center opacity-25 scale-105 filter brightness-75"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#1E2522] via-[#1E2522]/80 to-[#1E2522]/40" />
       </div>
