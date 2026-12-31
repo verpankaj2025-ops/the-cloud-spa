@@ -324,21 +324,21 @@ export function BlogIndexClientPage() {
               <div className="lg:col-span-5 p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-6">
                 <div className="space-y-4">
                   <div className="flex items-center gap-3 text-xs text-[#2C3A33]/60 font-medium">
-                    <span className="bg-[#C5A059]/10 text-[#C5A059] font-bold px-2.5 py-1 rounded-full uppercase">
+                    <span className="bg-[#C5A059]/10 text-[#8A6A25] font-bold px-2.5 py-1 rounded-full uppercase">
                       {featuredPost.category}
                     </span>
                     <span className="flex items-center gap-1">
-                      <Clock className="w-3.5 h-3.5 text-[#C5A059]" />
+                      <Clock className="w-3.5 h-3.5 text-[#8A6A25]" />
                       {featuredPost.readingTimeMinutes} min read
                     </span>
                     <span className="flex items-center gap-1">
-                      <Calendar className="w-3.5 h-3.5 text-[#C5A059]" />
+                      <Calendar className="w-3.5 h-3.5 text-[#8A6A25]" />
                       {featuredPost.publishedDate}
                     </span>
                   </div>
 
                   <Link href={`/blog/${featuredPost.slug}`} className="block">
-                    <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#1E2522] hover:text-[#C5A059] transition-colors leading-tight">
+                    <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#1E2522] hover:text-[#8A6A25] transition-colors leading-tight">
                       {featuredPost.title}
                     </h2>
                   </Link>
@@ -404,17 +404,17 @@ export function BlogIndexClientPage() {
                     <div className="p-6 space-y-3">
                       <div className="flex items-center justify-between text-[11px] text-[#2C3A33]/60 font-medium">
                         <span className="flex items-center gap-1">
-                          <Calendar className="w-3 h-3 text-[#C5A059]" />
+                          <Calendar className="w-3 h-3 text-[#8A6A25]" />
                           {post.publishedDate}
                         </span>
                         <span className="flex items-center gap-1">
-                          <Clock className="w-3 h-3 text-[#C5A059]" />
+                          <Clock className="w-3 h-3 text-[#8A6A25]" />
                           {post.readingTimeMinutes} min read
                         </span>
                       </div>
 
                       <Link href={`/blog/${post.slug}`} className="block">
-                        <h3 className="text-lg font-serif font-bold text-[#1E2522] hover:text-[#C5A059] transition-colors leading-snug line-clamp-2">
+                        <h3 className="text-lg font-serif font-bold text-[#1E2522] hover:text-[#8A6A25] transition-colors leading-snug line-clamp-2">
                           {post.title}
                         </h3>
                       </Link>
@@ -441,7 +441,7 @@ export function BlogIndexClientPage() {
 
                     <Link
                       href={`/blog/${post.slug}`}
-                      className="text-xs font-bold text-[#C5A059] hover:text-[#1E2522] flex items-center gap-1 transition-colors"
+                      className="text-xs font-bold text-[#8A6A25] hover:text-[#1E2522] flex items-center gap-1 transition-colors"
                     >
                       Read Post
                       <ChevronRight className="w-3.5 h-3.5" />
