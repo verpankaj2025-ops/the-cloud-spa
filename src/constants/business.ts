@@ -48,7 +48,7 @@ export const BUSINESS_DETAILS: LocalBusinessInfo = {
       displayHours: '11:00 AM – 8:00 PM (Open 7 Days a Week)',
     },
   ],
-  priceRange: '₹1,499 - ₹5,999',
+  priceRange: '₹999 - ₹5,999',
   paymentAccepted: [
     'Cash',
     'Credit Card',
