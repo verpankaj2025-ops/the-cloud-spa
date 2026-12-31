@@ -34,7 +34,7 @@ export const metadata: Metadata = {
 },
 
   description:
-    'The Cloud Spa in Gomti Nagar, Lucknow offers Thai, Balinese, Deep Tissue, Swedish and Couple Spa experiences, with appointment support near Brijwasi Bakery, Vivek Khand 4.',
+    'The Cloud Spa offers Thai, Balinese, Deep Tissue and Couple Spa in Gomti Nagar, Lucknow, near Brijwasi Bakery in Vivek Khand 4.',
 
   keywords: [
     'Spa in Gomti Nagar Lucknow',
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     siteName: BUSINESS_DETAILS.name,
     title: 'Spa in Gomti Nagar, Lucknow | The Cloud Spa',
     description:
-      'Thai, Balinese, Deep Tissue, Swedish and Couple Spa experiences in Gomti Nagar, Lucknow, near Brijwasi Bakery, Vivek Khand 4.',
+      'Thai, Balinese, Deep Tissue and Couple Spa experiences in Gomti Nagar, Lucknow, near Brijwasi Bakery.',
     images: [
       {
         url: `${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp`,
@@ -80,7 +80,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Best Spa in Gomti Nagar, Lucknow | The Cloud Spa',
     description:
-      'Thai, Balinese, Deep Tissue, Swedish and Couple Spa experiences in Gomti Nagar, Lucknow, near Brijwasi Bakery, Vivek Khand 4.',
+      'Thai, Balinese, Deep Tissue and Couple Spa experiences in Gomti Nagar, Lucknow, near Brijwasi Bakery.',
     images: [`${BUSINESS_DETAILS.url}/images/spa/hero-spa.webp`],
   },
 
