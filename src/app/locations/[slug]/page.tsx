@@ -43,7 +43,10 @@ export async function generateMetadata({
   const shouldIndex = location.slug === 'gomti-nagar';
 
   const meta = buildPageMetadata({
-  title: location.metaTitle,
+  title:
+    location.slug === 'gomti-nagar'
+      ? 'Best Spa in Gomti Nagar, Lucknow'
+      : location.metaTitle,
   description: location.metaDescription,
   path: `/locations/${location.slug}`,
   keywords: location.primaryKeywords,
