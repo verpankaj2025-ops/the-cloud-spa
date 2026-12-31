@@ -21,6 +21,23 @@ interface PageProps {
   }>;
 }
 
+const INDEXABLE_BLOG_TITLES: Record<string, string> = {
+  'benefits-of-thai-massage': 'Thai Massage Benefits in Lucknow',
+  'thai-massage-vs-deep-tissue-massage': 'Thai vs Deep Tissue Massage in Lucknow',
+  'deep-tissue-massage-for-office-workers': 'Deep Tissue Massage for Office Workers',
+  'how-often-should-you-get-a-massage': 'How Often to Get a Massage in Lucknow',
+  'spa-before-wedding': 'Pre-Wedding Spa in Lucknow',
+  'massage-for-it-professionals': 'Massage for IT Professionals in Lucknow',
+  'massage-after-gym': 'Post-Workout Massage in Lucknow',
+  'benefits-of-aromatherapy': 'Aromatherapy Massage Benefits in Lucknow',
+  'swedish-massage-guide': 'Swedish Massage Guide in Lucknow',
+  'weekend-relaxation-guide': 'Weekend Spa Relaxation in Lucknow',
+  'couple-spa-date-ideas-lucknow': 'Couple Spa Date Ideas in Lucknow',
+  'body-scrub-and-exfoliation-guide': 'Body Scrub Guide in Lucknow',
+  'vip-spa-etiquette-guide': 'Luxury Spa Etiquette Guide',
+  'customizing-your-massage-pressure': 'Massage Pressure Guide for Guests',
+};
+
 export async function generateStaticParams() {
   return BLOG_POSTS.map((post) => ({
     slug: post.slug,
@@ -46,7 +63,7 @@ export async function generateMetadata({
     : `${BUSINESS_DETAILS.url}${post.featuredImage.src}`;
 
   const meta = buildPageMetadata({
-    title: post.metaTitle,
+    title: INDEXABLE_BLOG_TITLES[post.slug] ?? post.metaTitle,
     description: post.metaDescription,
     path: canonicalPath,
     keywords: post.tags,
