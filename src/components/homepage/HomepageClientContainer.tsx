@@ -7,6 +7,7 @@
  */
 
 import React, { useState } from 'react';
+import dynamic from 'next/dynamic';
 import { AnnouncementBar } from './AnnouncementBar';
 import { HeaderNavigation } from '../ui/HeaderNavigation';
 import { HeroSection } from './HeroSection';
@@ -22,9 +23,15 @@ import { BlogPreviewSection } from './BlogPreviewSection';
 import { FinalCTASection } from './FinalCTASection';
 import { FooterSection } from '../ui/FooterSection';
 import { QuickActionBar } from './QuickActionBar';
-import { BookingFormModal } from '../ui/BookingFormModal';
 import { JsonLdSchemas } from './JsonLdSchemas';
 import { trackBookingModalOpen } from '../../lib/analytics';
+
+// The booking flow is only needed after a CTA click. Splitting it out keeps
+// the initial homepage JavaScript smaller without removing its SSR content.
+const BookingFormModal = dynamic(
+  () => import('../ui/BookingFormModal').then((mod) => mod.BookingFormModal),
+  { ssr: false }
+);
 
 export function HomepageClientContainer() {
   const [bookingModalOpen, setBookingModalOpen] = useState(false);
