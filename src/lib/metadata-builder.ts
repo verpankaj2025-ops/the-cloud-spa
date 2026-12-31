@@ -21,7 +21,7 @@ function limitMetaDescription(description: string): string {
   if (normalized.length <= 155) return normalized;
 
   const shortened = normalized.slice(0, 152).replace(/\s+\S*$/, '').trim();
-  return `${shortened}...`;
+  return shortened;
 }
 
 function buildCompactTitle(title: string): string {
