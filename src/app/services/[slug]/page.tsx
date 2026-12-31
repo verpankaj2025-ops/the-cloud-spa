@@ -13,6 +13,7 @@ import { buildPageMetadata } from '../../../lib/metadata-builder';
 import {
   generateBreadcrumbSchema,
   generateFAQSchema,
+  generateLocalBusinessSchema,
   generateServiceSchema,
 } from '../../../lib/schema-generator';
 import { ServiceDetailClient } from '../../../components/services/ServiceDetailClient';
@@ -56,14 +57,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     treatment.priceINR[60] ?? Object.values(treatment.priceINR)[0];
 
   const serviceTitle = treatment.name.includes('Gomti Nagar, Lucknow')
-  ? treatment.name
-  : `${treatment.name} in Gomti Nagar, Lucknow`;
+    ? treatment.name
+    : `${treatment.name} in Gomti Nagar, Lucknow`;
 
 const meta = buildPageMetadata({
-  title: `${serviceTitle} | Benefits & Pricing`,
+  title: serviceTitle,
   description:
-    `${treatment.shortDescription} Book ${treatment.name} at The Cloud Spa in Gomti Nagar, Lucknow. ` +
-    `Sessions start at ₹${startingPrice}.`,
+    `${treatment.shortDescription} Sessions from ₹${startingPrice}. Book at The Cloud Spa, Gomti Nagar.`,
   path: canonicalPath,
   keywords: treatment.targetKeywords,
   imageUrl: absoluteImageUrl,
@@ -174,6 +174,7 @@ export default async function ServiceDetailPage({ params }: Props) {
   };
 
   const serviceSchema = generateServiceSchema(treatment);
+  const localBusinessSchema = generateLocalBusinessSchema();
   const faqSchema = generateFAQSchema(pageTreatment.faqs);
 
   return (
@@ -189,6 +190,13 @@ export default async function ServiceDetailPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(serviceSchema),
+        }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(localBusinessSchema),
         }}
       />
 
