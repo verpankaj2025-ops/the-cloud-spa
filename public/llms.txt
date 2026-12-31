@@ -1,16 +1,22 @@
 # The Cloud Spa & Wellness Center
 
-> A professional day spa and massage center in Vivek Khand 4, Gomti Nagar, Lucknow.
+> Professional day spa and massage center in Vivek Khand 4, Gomti Nagar, Lucknow.
 
-## Business
+## Official business information
 
-- Official website: https://www.thecloudspa.in/
+- Website: https://www.thecloudspa.in/
 - Address: 4/526 Near Brijwasi Bakery, Vivek Khand 4, Gomti Nagar, Lucknow, Uttar Pradesh 226010
 - Phone: +91 94556 71995
 - Email: info@thecloudspa.in
-- Hours: 11:00 AM–8:00 PM, every day
+- Hours: 11:00 AM–8:00 PM every day
 - Booking: https://www.thecloudspa.in/book-now
-- Google Maps: https://maps.google.com/?q=The+Cloud+Spa+Lucknow
+- Maps: https://maps.google.com/?q=The+Cloud+Spa+Lucknow
+
+## Primary pages
+
+- Services directory: https://www.thecloudspa.in/services
+- Locations: https://www.thecloudspa.in/locations
+- Wellness blog: https://www.thecloudspa.in/blog
 
 ## Services
 
@@ -25,10 +31,10 @@
 - Jacuzzi Spa: https://www.thecloudspa.in/services/jacuzzi
 - Body Scrub: https://www.thecloudspa.in/services/body-scrub
 
-## Local area
+## Local service area
 
 The Cloud Spa serves Gomti Nagar and nearby Lucknow areas including Vivek Khand, Vipul Khand, Vibhuti Khand, Patrakarpuram, Indira Nagar, Hazratganj, Aliganj, Sushant Golf City, Chinhat and Jankipuram.
 
-## Guidance
+## Important guidance
 
 Service availability, therapist availability, session duration and current pricing should be confirmed with the front desk before visiting. Wellness services are not medical diagnosis or treatment.
