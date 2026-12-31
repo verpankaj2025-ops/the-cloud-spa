@@ -20,8 +20,13 @@ function limitMetaDescription(description: string): string {
   const normalized = description.replace(/\s+/g, ' ').trim();
   if (normalized.length <= 155) return normalized;
 
-  const shortened = normalized.slice(0, 152).replace(/\s+\S*$/, '').trim();
-  return shortened;
+  const preview = normalized.slice(0, 155);
+  const sentenceBoundary = preview.lastIndexOf('.');
+  if (sentenceBoundary >= 90) {
+    return preview.slice(0, sentenceBoundary + 1).trim();
+  }
+
+  return preview.slice(0, preview.lastIndexOf(' ')).trim();
 }
 
 function buildCompactTitle(title: string): string {
