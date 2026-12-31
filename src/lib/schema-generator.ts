@@ -68,7 +68,10 @@ export function generateLocalBusinessSchema() {
           description: treatment.shortDescription,
         },
         priceCurrency: 'INR',
-        price: treatment.priceINR[60] || treatment.priceINR[90],
+        price:
+          treatment.priceINR[60] ||
+          treatment.priceINR[90] ||
+          Object.values(treatment.priceINR)[0],
       })),
     },
   };
