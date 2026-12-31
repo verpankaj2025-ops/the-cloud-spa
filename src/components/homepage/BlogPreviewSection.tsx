@@ -23,10 +23,10 @@ export const BlogPreviewSection: React.FC = () => {
     },
     {
       id: 'blog-2',
-      slug: 'thai-massage-vs-deep-tissue-massage',
-      title: 'Why Couple Spa Packages Are Lucknow’s Favorite Anniversary Gift',
+      slug: 'couple-spa-date-ideas-lucknow',
+      title: 'Romantic Couple Spa Date Ideas in Lucknow: Luxury Private Suites at The Cloud Spa',
       excerpt:
-        'Explore what makes private VIP suites, hydrotherapy Jacuzzis, and synchronized aromatherapy massagers the ultimate romantic celebration.',
+        'Discover private couple spa experiences, synchronized massages, Jacuzzi relaxation and special-occasion ideas in Gomti Nagar.',
       date: 'July 29, 2026',
       readTime: '5 min read',
       category: 'Couple Spa',
@@ -34,10 +34,10 @@ export const BlogPreviewSection: React.FC = () => {
     },
     {
       id: 'blog-3',
-      slug: 'deep-tissue-massage-for-office-workers',
-      title: 'Deep Tissue vs. Swedish Massage: Which Therapy Do You Need?',
+      slug: 'swedish-massage-guide',
+      title: 'Complete Swedish Massage Guide: Gentle Effleurage Techniques for Total Body Relaxation',
       excerpt:
-        'Learn the key differences between fast muscle knot relief with deep fascial pressure versus gentle gliding relaxation for stress reduction.',
+        'Learn what to expect from Swedish Massage in Lucknow, including gentle pressure, classic strokes and relaxation benefits.',
       date: 'July 18, 2026',
       readTime: '6 min read',
       category: 'Therapy Guide',
