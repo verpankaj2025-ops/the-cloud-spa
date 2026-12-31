@@ -6,6 +6,7 @@
  */
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { Sparkles, Eye, ArrowRight, X } from 'lucide-react';
 import { LuxuryBadge } from '../ui/LuxuryBadge';
 import { LuxuryButton } from '../ui/LuxuryButton';
@@ -80,10 +81,12 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ onOpenBooking })
               onClick={() => setActiveImage(item.src)}
               className="group relative h-72 rounded-2xl overflow-hidden cursor-pointer shadow-md border border-black/5"
             >
-              <img
+              <Image
                 src={item.src}
                 alt={item.alt}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                fill
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
                 loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#1E2522]/90 via-[#1E2522]/30 to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />
@@ -130,11 +133,15 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ onOpenBooking })
           >
             <X className="w-8 h-8" />
           </button>
-          <img
-            src={activeImage}
-            alt="Expanded Spa View"
-            className="max-w-full max-h-[85vh] rounded-xl object-contain border border-white/10 shadow-2xl"
-          />
+          <div className="relative w-full max-w-5xl h-[85vh]">
+            <Image
+              src={activeImage}
+              alt="Expanded Spa View"
+              fill
+              sizes="100vw"
+              className="rounded-xl object-contain border border-white/10 shadow-2xl"
+            />
+          </div>
         </div>
       )}
     </section>
