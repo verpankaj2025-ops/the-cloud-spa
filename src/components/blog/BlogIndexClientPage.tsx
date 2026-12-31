@@ -6,6 +6,7 @@
  */
 
 import React, { useState, useMemo } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import {
   Search,
@@ -306,9 +307,11 @@ export function BlogIndexClientPage() {
           {featuredPost && (
             <div className="bg-white rounded-3xl border border-[#2C3A33]/10 overflow-hidden shadow-lg hover:shadow-xl transition-all grid grid-cols-1 lg:grid-cols-12 gap-0 group">
               <div className="lg:col-span-7 relative h-64 sm:h-80 lg:h-auto overflow-hidden">
-                <img
+                <Image
                   src={featuredPost.featuredImage.src}
                   alt={featuredPost.featuredImage.alt}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 58vw"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute top-4 left-4">
@@ -347,9 +350,11 @@ export function BlogIndexClientPage() {
 
                 <div className="pt-4 border-t border-[#2C3A33]/10 flex items-center justify-between">
                   <div className="flex items-center gap-3">
-                    <img
+                    <Image
                       src={featuredPost.author.avatar}
                       alt={featuredPost.author.name}
+                      width={36}
+                      height={36}
                       className="w-9 h-9 rounded-full object-cover border border-[#C5A059]"
                     />
                     <div>
@@ -383,9 +388,11 @@ export function BlogIndexClientPage() {
                 >
                   <div className="space-y-4">
                     <div className="relative h-48 overflow-hidden bg-[#2C3A33]/10">
-                      <img
+                      <Image
                         src={post.featuredImage.src}
                         alt={post.featuredImage.alt}
+                        fill
+                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"
                       />
@@ -420,9 +427,11 @@ export function BlogIndexClientPage() {
 
                   <div className="p-6 pt-0 border-t border-[#2C3A33]/10 mt-4 flex items-center justify-between">
                     <div className="flex items-center gap-2">
-                      <img
+                      <Image
                         src={post.author.avatar}
                         alt={post.author.name}
+                        width={28}
+                        height={28}
                         className="w-7 h-7 rounded-full object-cover border border-[#C5A059]/40"
                       />
                       <span className="text-xs text-[#2C3A33]/80 font-medium truncate max-w-[120px]">
