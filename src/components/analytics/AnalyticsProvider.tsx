@@ -94,6 +94,7 @@ export function AnalyticsProvider({ children }: { children?: React.ReactNode }) 
                 gtag('js', new Date());
                 gtag('config', '${ga4Id}', {
                   page_path: window.location.pathname,
+                  send_page_view: false,
                   anonymize_ip: true
                 });
               `,
@@ -135,7 +136,6 @@ export function AnalyticsProvider({ children }: { children?: React.ReactNode }) 
               s.parentNode.insertBefore(t,s)}(window, document,'script',
               'https://connect.facebook.net/en_US/fbevents.js');
               fbq('init', '${pixelId}');
-              fbq('track', 'PageView');
             `,
           }}
         />
