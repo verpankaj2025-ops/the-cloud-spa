@@ -11,9 +11,9 @@ import { BlogIndexClientPage } from '../../components/blog/BlogIndexClientPage';
 
 export async function generateMetadata(): Promise<Metadata> {
   const meta = buildPageMetadata({
-    title: 'Wellness & Spa Blog | Thai Massage, Deep Tissue & Stress Relief Guides Lucknow',
+    title: 'Wellness & Spa Blog in Lucknow',
     description:
-      'Explore practical wellness guides on Thai massage, Deep Tissue massage, spa preparation, couple wellness and relaxation choices at The Cloud Spa in Gomti Nagar, Lucknow.',
+      'Read Thai massage, Deep Tissue, spa preparation and wellness guides from The Cloud Spa in Gomti Nagar, Lucknow.',
     path: '/blog',
     keywords: [
       'Lucknow Spa Blog',
