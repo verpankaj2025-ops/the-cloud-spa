@@ -6,6 +6,7 @@
  */
 
 import React, { useState } from 'react';
+import Image from 'next/image';
 import { Clock, CheckCircle2, MessageCircle, PhoneCall, Sparkles } from 'lucide-react';
 import { SpaTreatment } from '../../types/spa';
 import { LuxuryCard } from './LuxuryCard';
@@ -38,12 +39,12 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
     <LuxuryCard variant="elevated" padding="none" className="flex flex-col h-full group">
       {/* Treatment Image Header */}
       <div className="relative h-60 w-full overflow-hidden bg-[#ECE7DE]">
-        <img
+        <Image
           src={treatment.image.src}
           alt={treatment.image.alt}
           width={treatment.image.width}
           height={treatment.image.height}
-          loading="lazy"
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
